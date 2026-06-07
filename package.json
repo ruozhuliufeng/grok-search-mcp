@@ -1,0 +1,22 @@
+{
+  "name": "grok-search-mcp",
+  "version": "1.0.0",
+  "description": "可部署的远程 MCP 服务（Streamable HTTP），为 Claude Code / Codex 提供 Grok 联网搜索与网页抓取，客户端无需本地安装",
+  "type": "module",
+  "main": "server.mjs",
+  "bin": {
+    "grok-search-mcp": "server.mjs"
+  },
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "server.mjs",
+    "src/"
+  ],
+  "keywords": ["mcp", "grok", "search", "claude-code", "codex", "remote", "streamable-http"],
+  "license": "MIT"
+}
